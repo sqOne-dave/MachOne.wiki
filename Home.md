@@ -8,7 +8,8 @@ import random
 pygame.init()
 
 # Bildschirmgröße
-WIDTH, HEIGHT = 800, 600
+WIDTH, HEIGHT = 1920, 1080
+
 
 # Farben
 BLACK = (0, 0, 0)
