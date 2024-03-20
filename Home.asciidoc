@@ -1,6 +1,6 @@
 Welcome to the MachOne wiki!
 
-#pygame import
+#pygame Funktionen importieren
 import pygame
 #import der Random Funktion die Zufallszahlen generiert
 import random
